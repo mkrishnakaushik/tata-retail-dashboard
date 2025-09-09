@@ -3,8 +3,10 @@ import pandas as pd
 import plotly.express as px
 
 # Load cleaned data
-cleaned_data_path = r'C:\Users\Pawan Kumar\Desktop\dataanalytics\data\processed\cleaned_retail_data.csv'
-customer_segments_path = r'C:\Users\Pawan Kumar\Desktop\dataanalytics\data\processed\customer_spending_segments.csv'
+
+
+cleaned_data_path = 'data/processed/cleaned_retail_data.csv'
+customer_segments_path = 'data/processed/customer_spending_segments.csv'
 
 data = pd.read_csv(cleaned_data_path, encoding='latin1')
 customers = pd.read_csv(customer_segments_path, encoding='latin1')
